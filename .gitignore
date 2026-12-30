@@ -1,0 +1,17 @@
+# Godot 4 cache & local editor files
+.godot/
+*.translation
+
+# Temporary scratch & verification screenshots
+.scratch/
+
+# Build & export artifacts
+build/
+export/
+*.pck
+*.wasm
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
